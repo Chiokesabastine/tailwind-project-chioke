@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles/output.css">
+</head>
+
+<body class="bg-slate-900 text-white font-sans">
+
+  <!-- NAVBAR -->
+  <header class="flex items-center justify-between px-6 py-4 lg:px-16">
+    <h1 class="text-xl font-bold">⚡ Nexus</h1>
+
+    <nav class="hidden md:flex space-x-8 text-sm">
+      <a href="#" class="hover:text-blue-400">Home</a>
+      <a href="#" class="hover:text-blue-400">Services</a>
+      <a href="#" class="hover:text-blue-400">About</a>
+      <a href="#" class="hover:text-blue-400">Contact</a>
+    </nav>
+
+    <button class="hidden md:block bg-blue-600 px-4 py-2 rounded-lg text-sm hover:bg-blue-700">
+      Get Started
+    </button>
+
+    <!-- Mobile menu icon -->
+    <button class="md:hidden text-2xl">☰</button>
+  </header>
+
+  <!-- HERO -->
+  <section class="px-6 py-12 lg:px-16 lg:flex lg:items-center lg:justify-between">
+    
+    <div class="max-w-xl">
+      <h2 class="text-3xl md:text-5xl font-bold leading-tight">
+        Build Your <span class="text-blue-400">Digital</span> Future
+      </h2>
+
+      <p class="mt-6 text-gray-400">
+        Transform your business with cutting-edge solutions that drive growth and innovation in the digital landscape.
+      </p>
+
+      <div class="mt-6 flex flex-col sm:flex-row gap-4">
+        <button class="bg-blue-600 px-6 py-3 rounded-lg hover:bg-blue-700">
+          Start Your Journey
+        </button>
+        <button class="border border-gray-600 px-6 py-3 rounded-lg hover:bg-gray-800">
+          Learn More
+        </button>
+      </div>
+    </div>
+
+    <!-- Image -->
+    <div class="mt-10 lg:mt-0">
+      <img src="images/ui images.png"
+           alt="Person working on a laptop"
+           class="rounded-xl w-full max-w-md mx-auto">
+    </div>
+
+  </section>
+
+  <!-- SERVICES -->
+  <section class="px-6 py-16 lg:px-16 bg-slate-800 text-center">
+    <h3 class="text-3xl font-bold">Our Services</h3>
+    <p class="text-gray-400 mt-4 max-w-xl mx-auto">
+      We provide comprehensive solutions to help your business thrive in the digital age
+    </p>
+
+    <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      
+      <div class="bg-slate-700 p-6 rounded-xl text-left">
+        <div class="text-blue-400 text-xl">💻</div>
+        <h4 class="mt-4 font-bold">Web Development</h4>
+        <p class="text-gray-400 mt-2 text-sm">
+          Custom websites and web applications built with modern technologies.
+        </p>
+      </div>
+
+      <div class="bg-slate-700 p-6 rounded-xl text-left">
+        <div class="text-green-400 text-xl">📱</div>
+        <h4 class="mt-4 font-bold">Mobile Apps</h4>
+        <p class="text-gray-400 mt-2 text-sm">
+          Native and cross-platform mobile applications.
+        </p>
+      </div>
+
+      <div class="bg-slate-700 p-6 rounded-xl text-left">
+        <div class="text-purple-400 text-xl">📊</div>
+        <h4 class="mt-4 font-bold">Digital Marketing</h4>
+        <p class="text-gray-400 mt-2 text-sm">
+          Strategic campaigns that boost your online presence.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="px-6 py-16 lg:px-16 lg:flex lg:items-center gap-10">
+
+    <img src="images/ui images 2 .png"
+         alt="Team members collaborating"
+         title="Team members collaborating"
+         class="rounded-xl w-full max-w-md mx-auto">
+
+    <div class="mt-10 lg:mt-0">
+      <h3 class="text-3xl font-bold">About Nexus</h3>
+      <p class="text-gray-400 mt-4">
+        We are a forward-thinking technology company dedicated to helping businesses navigate the digital transformation journey.
+      </p>
+
+      <div class="flex gap-10 mt-6">
+        <div>
+          <h4 class="text-2xl font-bold text-blue-400">150+</h4>
+          <p class="text-gray-400 text-sm">Projects Completed</p>
+        </div>
+        <div>
+          <h4 class="text-2xl font-bold text-green-400">98%</h4>
+          <p class="text-gray-400 text-sm">Client Satisfaction</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section class="px-6 py-16 lg:px-16 bg-slate-800 text-center">
+    <h3 class="text-3xl font-bold">Get In Touch</h3>
+    <p class="text-gray-400 mt-4">
+      Ready to start your project? Let's discuss.
+    </p>
+
+    <div class="mt-10 grid gap-8 lg:grid-cols-2 text-left">
+      
+      <!-- Info -->
+      <div class="space-y-4">
+        <p>📧 hello@nexus.com</p>
+        <p>📞 +234 (81455) 566673</p>
+        <p>📍 123 Business Ave</p>
+      </div>
+
+      <!-- Form -->
+      <form class="space-y-4">
+        <input type="text" placeholder="Your Name"
+          class="w-full p-3 rounded-lg bg-slate-700 border border-slate-600">
+
+        <input type="email" placeholder="Your Email"
+          class="w-full p-3 rounded-lg bg-slate-700 border border-slate-600">
+
+        <textarea placeholder="Your Message"
+          class="w-full p-3 rounded-lg bg-slate-700 border border-slate-600"></textarea>
+
+        <button type="submit" class="w-full bg-blue-600 py-3 rounded-lg hover:bg-blue-700">
+          Send Message
+        </button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="px-6 py-6 lg:px-16 border-t border-slate-700 flex flex-col md:flex-row justify-between items-center text-sm">
+    <p>⚡ Nexus</p>
+    <p class="text-gray-400 mt-2 md:mt-0">© 2026 Nexus. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
